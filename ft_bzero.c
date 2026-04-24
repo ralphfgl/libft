@@ -6,7 +6,7 @@
 /*   By: rfeghali <rfeghali@learner.42.tech>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/04/20 19:51:03 by rfeghali          #+#    #+#             */
-/*   Updated: 2026/04/20 20:01:55 by rfeghali         ###   ########.fr       */
+/*   Updated: 2026/04/21 10:35:38 by rfeghali         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -24,5 +24,5 @@ void	ft_bzero(void *s, size_t n)
 		ptr[i] = '\0';
 		i++;
 	}
-	return (s);
+	return ;
 }

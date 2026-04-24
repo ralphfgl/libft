@@ -6,7 +6,7 @@
 /*   By: rfeghali <rfeghali@learner.42.tech>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/04/20 19:27:02 by rfeghali          #+#    #+#             */
-/*   Updated: 2026/04/20 19:31:47 by rfeghali         ###   ########.fr       */
+/*   Updated: 2026/04/23 16:46:57 by rfeghali         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -23,7 +23,7 @@ void	*ft_memset(void *s, int c, size_t n)
 	ptr = (unsigned char *)s;
 	uc = (unsigned char)c;
 	i = 0;
-	while (ptr[i] && i < n)
+	while (i < n)
 	{
 		ptr[i] = uc;
 		i++;
