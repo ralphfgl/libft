@@ -6,7 +6,7 @@
 /*   By: rfeghali <rfeghali@learner.42.tech>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/04/22 13:51:45 by rfeghali          #+#    #+#             */
-/*   Updated: 2026/04/26 15:24:02 by rfeghali         ###   ########.fr       */
+/*   Updated: 2026/04/26 20:51:12 by rfeghali         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -21,9 +21,11 @@ int	ft_strncmp(const char *s1, const char *s2, size_t n)
 	i = 0;
 	while (i < n && s1[i] && s2[i])
 	{
-		if (s1[i] != s2[i])
-			return (*(s1 + i) - *(s2 + i));
+		if (s1[i] - s2[i])
+			return ((unsigned char)s1[i] - (unsigned char)s2[i]);
 		i++;
 	}
-	return (*(s1 + i) - *(s2 + i));
+	if (i < n)
+		return ((unsigned char)s1[i] - (unsigned char)s2[i]);
+	return (0);
 }

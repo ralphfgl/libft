@@ -6,7 +6,7 @@
 /*   By: rfeghali <rfeghali@learner.42.tech>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/04/20 16:15:49 by rfeghali          #+#    #+#             */
-/*   Updated: 2026/04/26 19:32:02 by rfeghali         ###   ########.fr       */
+/*   Updated: 2026/04/26 20:34:22 by rfeghali         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -21,9 +21,9 @@ int	ft_atoi(const char *nptr)
 		return (0);
 	sign = 1;
 	result = 0;
-	while (*nptr && (*nptr >= 9 && *nptr <= 13))
+	while (*nptr && ((*nptr >= 9 && *nptr <= 13) || *nptr == ' '))
 		nptr++;
-	while (*nptr && (*nptr == '+' || *nptr == '-'))
+	if (*nptr && (*nptr == '+' || *nptr == '-'))
 	{
 		if (*nptr == '-')
 			sign = -sign;
