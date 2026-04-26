@@ -143,7 +143,26 @@ int	main(void)
 	//printf("%s\n", ft_substr("01234567test", 8, 2));
 
 	// strjoin
-	printf("%s\n", ft_strjoin("je fais un", "test"));
+	//printf("%s\n", ft_strjoin("je fais un", "test"));
+
+	// strtrim
+	//printf("%s\n", ft_strtrim("12test122211", "12"));
+	//printf("%s\n", ft_strtrim("12111111122222222221test122211111111111111111111", "12"));
+	//printf("%s\n", ft_strtrim("12test122211d", "12"));
+
+	// split
+	char	**res;
+	res = ft_split("je tu il incroyable fais des test", ' ');
+	while (*res)
+	{
+		printf("%s\n", *res);
+		*res++;
+	}
+
+	// itoa
+//	printf("ft_itoa :%s\n", ft_itoa(101123001));
+//	printf("ft_itoa :%s\n", ft_itoa(0));
+//	printf("ft_itoa :%s\n", ft_itoa(-2147483648));
 
 	// strmapi
 //char	*str = ft_strmapi("je fais des test", &mapi);
