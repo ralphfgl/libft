@@ -15,7 +15,7 @@
 char	*ft_substr(char const *s, unsigned int start, size_t len)
 {
 	char	*sub;
-	size_t	src_len;	
+	size_t	src_len;
 	size_t	i;
 
 	if (!s)

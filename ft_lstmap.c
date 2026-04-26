@@ -6,7 +6,7 @@
 /*   By: rfeghali <rfeghali@learner.42.tech>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/04/23 18:14:39 by rfeghali          #+#    #+#             */
-/*   Updated: 2026/04/26 11:08:38 by rfeghali         ###   ########.fr       */
+/*   Updated: 2026/04/26 19:25:06 by rfeghali         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -25,14 +25,14 @@ t_list	*ft_lstmap(t_list *lst, void *(*f)(void *), void (*del)(void *))
 	{
 		content = f(lst->content);
 		new_node = ft_lstnew(content);
-		if (new_node)
+		if (!new_node)
 		{
 			del(content);
 			ft_lstclear(&new_lst, del);
 			return (NULL);
 		}
-			ft_lstadd_back(&new_lst, new_node);
-			lst = lst->next;
+		ft_lstadd_back(&new_lst, new_node);
+		lst = lst->next;
 	}
 	return (new_lst);
 }

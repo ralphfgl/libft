@@ -6,7 +6,7 @@
 /*   By: rfeghali <rfeghali@learner.42.tech>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/04/23 17:20:41 by rfeghali          #+#    #+#             */
-/*   Updated: 2026/04/23 20:12:34 by rfeghali         ###   ########.fr       */
+/*   Updated: 2026/04/26 19:21:57 by rfeghali         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -17,7 +17,7 @@ void	ft_lstclear(t_list **lst, void (*del)(void *))
 	t_list	*cur;
 	t_list	*tmp;
 
-	if (!lst || !*lst || del)
+	if (!lst || !*lst || !del)
 		return ;
 	cur = *lst;
 	while (cur)

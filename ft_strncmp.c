@@ -6,7 +6,7 @@
 /*   By: rfeghali <rfeghali@learner.42.tech>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/04/22 13:51:45 by rfeghali          #+#    #+#             */
-/*   Updated: 2026/04/22 14:09:59 by rfeghali         ###   ########.fr       */
+/*   Updated: 2026/04/26 15:24:02 by rfeghali         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -26,4 +26,4 @@ int	ft_strncmp(const char *s1, const char *s2, size_t n)
 		i++;
 	}
 	return (*(s1 + i) - *(s2 + i));
-}		
+}

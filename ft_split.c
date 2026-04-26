@@ -6,12 +6,11 @@
 /*   By: rfeghali <rfeghali@learner.42.tech>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/04/24 17:56:27 by rfeghali          #+#    #+#             */
-/*   Updated: 2026/04/24 19:51:08 by rfeghali         ###   ########.fr       */
+/*   Updated: 2026/04/26 18:41:03 by rfeghali         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
-#include <unistd.h>
 
 static void	free_array(char **res, int m)
 {
@@ -63,13 +62,15 @@ static char	*get_word(char const *s, char c, int *index)
 	return (word);
 }
 
-char **ft_split(char const *s, char c)
+char	**ft_split(char const *s, char c)
 {
 	int		len;
 	char	**res;
 	int		i;
 	int		index;
 
+	if (!s)
+		return (NULL);
 	len = count_word(s, c);
 	res = malloc(sizeof(char *) * (len + 1));
 	if (!res)
@@ -81,20 +82,8 @@ char **ft_split(char const *s, char c)
 	{
 		res[i] = get_word(s, c, &index);
 		if (!res[i])
-			return(free_array(res, i), NULL);
+			return (free_array(res, i), NULL);
 		i++;
 	}
 	return (res);
-}
-
-int	main(void)
-{
-	char	**res;
-	
-	res = ft_split("je tu il incroyable fais des test", ' ');
-	while (*res)
-	{
-		printf("%s\n", *res);
-		*res++;
-	}
 }

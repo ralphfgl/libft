@@ -6,7 +6,7 @@
 /*   By: rfeghali <rfeghali@learner.42.tech>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/04/23 16:37:58 by rfeghali          #+#    #+#             */
-/*   Updated: 2026/04/24 16:41:27 by rfeghali         ###   ########.fr       */
+/*   Updated: 2026/04/26 16:11:25 by rfeghali         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -49,10 +49,7 @@ char	*ft_itoa(int n)
 		res[0] = '-';
 	}
 	if (nb == 0)
-	{
-		res[0] = '0';
-		return (res);
-	}
+		return (res[0] = '0', res);
 	while (nb > 0)
 	{
 		res[--len] = nb % 10 + '0';

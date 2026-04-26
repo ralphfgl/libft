@@ -6,7 +6,7 @@
 /*   By: rfeghali <rfeghali@learner.42.tech>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/04/23 17:05:33 by rfeghali          #+#    #+#             */
-/*   Updated: 2026/04/23 17:14:51 by rfeghali         ###   ########.fr       */
+/*   Updated: 2026/04/26 19:14:34 by rfeghali         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -16,10 +16,13 @@ void	ft_lstadd_back(t_list **lst, t_list *new)
 {
 	t_list	*last;
 
-	last = ft_lstlast(*lst);
-	if (!last)
+	if (!lst || !new)
+		return ;
+	if (*lst == NULL)
+	{
 		*lst = new;
-	else
-		last->next = new;
+		return ;
+	}
+	last = ft_lstlast(*lst);
+	last->next = new;
 }
-
