@@ -21,7 +21,7 @@ $(NAME): $(OBJ)
 	ar rc $(NAME) $(OBJ)
 
 %.o: %.c
-	$(CC) $(CFLAGS) -c $(SRC) -I .
+	$(CC) $(CFLAGS) -c $< -o $@ -I .
 
 clean:
 	rm -f $(OBJ)

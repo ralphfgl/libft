@@ -6,7 +6,7 @@
 /*   By: rfeghali <rfeghali@learner.42.tech>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/04/22 18:12:01 by rfeghali          #+#    #+#             */
-/*   Updated: 2026/04/22 19:54:26 by rfeghali         ###   ########.fr       */
+/*   Updated: 2026/04/27 13:47:08 by rfeghali         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -29,7 +29,7 @@ char	*ft_substr(char const *s, unsigned int start, size_t len)
 	if (!sub)
 		return (NULL);
 	i = 0;
-	while (i < len && s[i])
+	while (i < len && s[start + i])
 	{
 		sub[i] = s[start + i];
 		i++;

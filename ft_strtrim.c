@@ -6,7 +6,7 @@
 /*   By: rfeghali <rfeghali@learner.42.tech>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/04/24 15:09:45 by rfeghali          #+#    #+#             */
-/*   Updated: 2026/04/24 16:13:58 by rfeghali         ###   ########.fr       */
+/*   Updated: 2026/04/27 13:52:37 by rfeghali         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -20,10 +20,12 @@ char	*ft_strtrim(char const *s1, char const *set)
 	if (!s1 || !set)
 		return (NULL);
 	i = 0;
-	while (ft_strchr(set, s1[i]))
+	while (s1[i] && ft_strchr(set, s1[i]))
 		i++;
+	if (!s1[i])
+		return (ft_strdup(""));
 	end = ft_strlen(s1) - 1;
-	while (ft_strchr(set, s1[end]))
+	while (end > i && ft_strchr(set, s1[end]))
 		end--;
 	return (ft_substr(s1, i, end - i + 1));
 }

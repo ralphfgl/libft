@@ -6,7 +6,7 @@
 /*   By: rfeghali <rfeghali@learner.42.tech>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/04/22 14:43:57 by rfeghali          #+#    #+#             */
-/*   Updated: 2026/04/23 16:36:26 by rfeghali         ###   ########.fr       */
+/*   Updated: 2026/04/27 13:50:53 by rfeghali         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -18,7 +18,7 @@ void	*ft_calloc(size_t nmemb, size_t size)
 	size_t			i;
 	size_t			total;
 
-	if (size != 0 && nmemb >= SIZE_MAX / size)
+	if (size && nmemb > SIZE_MAX / size)
 		return (NULL);
 	total = size * nmemb;
 	ptr = (unsigned char *)malloc(total);
