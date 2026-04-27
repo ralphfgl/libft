@@ -39,7 +39,7 @@ Include in your project:
 
 * **Libc reimplementations**: `strlen`, `memcpy`, `strlcpy`, etc.
 * **Additional functions**: `ft_split`, `ft_itoa`, `ft_strjoin`
-* **Linked lists **: `ft_lstnew`, `ft_lstadd_back`, `ft_lstmap`
+* **Linked lists**: `ft_lstnew`, `ft_lstadd_back`, `ft_lstmap`
 
 All functions use the `ft_` prefix.
 
