@@ -6,11 +6,12 @@
 /*   By: rfeghali <rfeghali@learner.42.tech>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/04/20 16:15:49 by rfeghali          #+#    #+#             */
-/*   Updated: 2026/04/26 20:34:22 by rfeghali         ###   ########.fr       */
+/*   Updated: 2026/04/28 18:54:11 by rfeghali         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
+#include <stddef.h>
 
 int	ft_atoi(const char *nptr)
 {
